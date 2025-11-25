@@ -1,0 +1,40 @@
+body {
+  font-family: sans-serif;
+  background: #0f172a;
+  color: #fff;
+  margin: 0;
+}
+
+/* telas empilhadas */
+.page { display:none; padding:40px 20px; }
+.page.active { display:block; }
+
+/* login */
+.tabs { display:flex; gap:10px; margin-top:15px; }
+.tab { flex:1; background:#334155; border:none; padding:10px; color:#fff; cursor:pointer; }
+.tab.active { background:#1e293b; }
+
+.tab-content { display:none; margin-top:15px; }
+.tab-content.active { display:block; }
+
+input {
+  width:100%; padding:12px; border-radius:5px; border:none;
+  margin-top:10px; background:#1e293b; color:white;
+}
+
+button {
+  width:100%; margin-top:15px; padding:12px;
+  background:#0ea5e9; border:none; border-radius:6px;
+  font-weight:bold; cursor:pointer; color:white;
+}
+
+header {
+  display:flex; justify-content:space-between;
+  align-items:center; margin-bottom:20px;
+}
+
+#lista { list-style:none; padding:0; }
+#lista li {
+  background:#1e293b; padding:15px; margin-bottom:10px;
+  border-radius:6px;
+}

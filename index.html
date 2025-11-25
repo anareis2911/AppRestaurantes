@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LocalRate - Restaurantes Blumenau</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+<body>
+
+<!-- ================= LOGIN ================= -->
+<div id="login-screen" class="page active">
+    <h1>LocalRate</h1>
+    <p>Descubra restaurantes em Blumenau 🍽️</p>
+
+    <div class="tabs">
+        <button class="tab active" data-tab="login">Entrar</button>
+        <button class="tab" data-tab="register">Cadastrar</button>
+    </div>
+
+    <!-- Login -->
+    <div id="tab-login" class="tab-content active">
+        <input id="login-email" type="email" placeholder="Email" required>
+        <input id="login-pass" type="password" placeholder="Senha" required>
+        <button id="btn-login">Entrar</button>
+    </div>
+
+    <!-- Registro -->
+    <div id="tab-register" class="tab-content">
+        <input id="reg-email" type="email" placeholder="Email" required>
+        <input id="reg-pass" type="password" placeholder="Senha" required>
+        <input id="reg-pass2" type="password" placeholder="Confirmar senha" required>
+        <button id="btn-register">Cadastrar</button>
+    </div>
+
+    <p id="auth-msg"></p>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="app-screen" class="page">
+    <header>
+        <h2>🍽 Restaurantes de Blumenau</h2>
+        <button id="logout">Sair</button>
+    </header>
+
+    <input id="search" placeholder="Pesquisar restaurante...">
+
+    <ul id="lista"></ul>
+</div>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>
